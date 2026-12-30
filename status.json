@@ -1,6 +1,6 @@
 {
- "checked_at": "2026-12-29 22:28:03",
- "checked_at_epoch": 1798570683,
+ "checked_at": "2026-12-30 03:35:00",
+ "checked_at_epoch": 1798589100,
  "targets": [
   {
    "id": "nerkh_site",
@@ -8,23 +8,23 @@
    "group": "نرخ",
    "ok": true,
    "detail": "کد 200",
-   "ms": 226
+   "ms": 146
   },
   {
    "id": "nerkh_data",
    "name": "تازگی دیتای نرخ",
    "group": "نرخ",
-   "ok": true,
-   "detail": "آخرین آپدیت 2 دقیقه پیش",
-   "ms": 135
+   "ok": false,
+   "detail": "آخرین آپدیت 308 دقیقه پیش",
+   "ms": 112
   },
   {
    "id": "sub_data",
    "name": "اشتراک SUB",
    "group": "اشتراک",
    "ok": true,
-   "detail": "320 کانفیگ",
-   "ms": 162
+   "detail": "317 کانفیگ",
+   "ms": 148
   },
   {
    "id": "panel_bpb",
@@ -32,7 +32,7 @@
    "group": "پنل‌ها",
    "ok": true,
    "detail": "کد 403",
-   "ms": 79
+   "ms": 179
   },
   {
    "id": "panel_nahan",
@@ -40,7 +40,7 @@
    "group": "پنل‌ها",
    "ok": true,
    "detail": "کد 403",
-   "ms": 105
+   "ms": 76
   },
   {
    "id": "panel_adab",
@@ -56,7 +56,7 @@
    "group": "ربات‌ها",
    "ok": true,
    "detail": "پاسخ‌گو",
-   "ms": 471
+   "ms": 302
   },
   {
    "id": "bot_sub",
@@ -64,7 +64,7 @@
    "group": "ربات‌ها",
    "ok": true,
    "detail": "پاسخ‌گو",
-   "ms": 2660
+   "ms": 291
   },
   {
    "id": "bot_status",
@@ -72,7 +72,7 @@
    "group": "ربات‌ها",
    "ok": true,
    "detail": "پاسخ‌گو",
-   "ms": 440
+   "ms": 292
   }
  ]
 }
